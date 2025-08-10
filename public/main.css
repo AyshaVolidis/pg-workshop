@@ -1,1 +1,94 @@
-/*Add styling below*/
+
+nav {
+  background-color: #2196f3; 
+  padding: 1rem 2rem;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+nav .brand-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+.table-container {
+  margin: 20px auto;
+  max-width: 600px;
+  overflow-x: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#users-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#users-table th {
+  background-color: #1976d2;
+  color: white;
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 2px solid #1565c0;
+}
+
+#users-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  color: #333;
+}
+
+#users-table tr:nth-child(even) {
+  background-color: #f3f6fc;
+}
+
+#users-table tr:hover {
+  background-color: #e3f2fd;
+  cursor: pointer;
+}
+
+form.form {
+  background-color: #ffffff;
+  padding: 20px;
+  max-width: 500px;
+  margin: 30px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* حقول الإدخال */
+form.form input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+form.form input[type="text"]:focus {
+  border-color: #2196f3;
+  outline: none;
+}
+
+/* زر الإرسال */
+form.form button {
+  background-color: #2196f3;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form.form button:hover {
+  background-color: #1976d2;
+}
